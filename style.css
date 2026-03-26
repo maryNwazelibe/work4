@@ -1,0 +1,171 @@
+.box{
+    width: 90%;
+    height: 50%;
+    /* border-top-left-radius: 1000%; */
+    /* border-bottom-left-radius: 1000%; */
+    margin-left: 20%;
+    /* background-color: aliceblue; */
+}
+.school{
+    position: fixed;
+    top:0;
+    background-color: yellow;
+    display: flex;
+    flex-direction:column;
+    width: 100%;
+
+}
+.school a.one{
+    /* background-color: rgb(141, 62, 220); */
+    padding: 10px;
+    font-size: 12px;
+    border-radius: 40px;
+    color: rgb(21, 146, 129);
+    text-decoration: none;
+    cursor: pointer;
+    /* margin-left: 80px; */
+
+}
+.school .btn{
+    font-size: 10px;
+    font-weight: 700;
+    color: rgb(21, 146, 129);
+    width: auto;
+    height: 30px;
+}
+.btn:hover{
+    box-shadow: rgb(54, 254, 248) 1px 1px;
+}
+.school a.one:hover{
+    color: aquamarine;
+}
+*{
+    /* background-color: white; */
+    font-size: 18px;
+}
+.bg-down{
+    padding: 10px 40px;
+    color: aliceblue;
+    margin-right: 100%;
+    font-weight: 600;
+    font-size: 45px;
+}
+.bgh{
+    position: fixed;
+    top:0;
+    right:0;
+    width:80%;
+    height: 90%;
+    /* background-image: url(imgs/im1.png); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    z-index: -10;
+    overflow: hidden;
+
+}
+.bgh img{
+    width: 103%;
+    z-index: inherit;
+
+}
+.mary{
+    margin-top: 15%;
+    margin-left: 20%;
+    width: 90%;
+}
+.text{
+    font-size: 12px   ;
+    font-weight: 200;
+}
+.house{
+    position: sticky;
+    top: 0;
+    z-index: -10;
+    margin-top: 10px;
+    background-color: red;
+}
+.house img{
+    position: absolute;
+    z-index: -19;
+    width: 100%;
+}
+.house .about{
+    margin: auto;
+    width:80%;
+    padding:32px; 
+    font-size: 14px;
+    padding-top:10rem;
+    padding-bottom:5rem;
+    background: rgb(225,225,225,.4); 
+}
+.mary{
+    width: 350px;
+    margin-left: 15%;
+    margin-top: 150px;
+
+}
+.house .about {
+    margin: auto;
+    margin-left:60%;
+    width:auto;
+    padding-bottom:12rem;
+    padding-top: 12rem;
+    height: 600px;
+}
+
+.house .about h3{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.house .about p{
+    font-size: 12px;
+    font-weight: 300;
+}
+.house img{
+    transform: rotate(180deg);
+  }
+  
+  @media screen and (min-width:768px) {
+    /* desktop  */
+    .school{
+
+        flex-direction: row;
+        position: absolute;
+        width: auto;
+        right: 30px;
+        background: transparent;
+
+    
+    }
+    
+  }
+.min-section{
+    color: black;
+
+}
+.min-section h6{
+    font-size: 20px;
+    font-weight: 600;
+}
+.content{
+    font-size: 12px;
+}
+.min-section .btn{
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px;
+    color: rgb(20, 21, 21);
+    text-decoration: none;
+    cursor: pointer;
+}
+.container input{
+    outline:0;
+}
+@media screen and (min-width:768px) {
+    .min-section{
+        width: 100%;
+    }
+    
+}
